@@ -1,0 +1,11 @@
+# created when the app runs or is packaged
+build/
+release/
+
+# Python
+__pycache__/
+*.pyc
+
+# editor / tools
+.vscode/
+.claude/

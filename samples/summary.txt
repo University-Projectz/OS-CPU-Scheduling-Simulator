@@ -1,0 +1,23 @@
+Sample cases — best algorithm per input
+All cases: Round Robin quantum = 2. Best = lowest average waiting time.
+
+Case                 Processes      FCFS     HPF      RR    SRTF   Best waiting   Best response
+--------------------------------------------------------------------------------------------
+01_pdf_sample               10     58.81   46.84   57.25   28.34   SRTF           RR
+02_similar_bursts           10     21.95   21.92   40.86   20.91   SRTF           RR
+03_varied_bursts            10     74.23   65.26  105.99   52.29   SRTF           RR
+04_spread_arrivals           8      4.57    3.96    6.97    3.41   SRTF           SRTF
+
+Numbers are average waiting times.
+SRTF is optimal for average waiting time, so it is expected to win that column;
+Round Robin usually wins average response time (how soon a process first runs).
+
+Inputs:
+  01_pdf_sample: Sample input from the project PDF
+      n = 10, arrival ~ N(8.5, 1.4), burst ~ N(10, 5.3), priority ~ Poisson(7.9)
+  02_similar_bursts: Burst times close to each other
+      n = 10, arrival ~ N(8, 3), burst ~ N(6, 0.5), priority ~ Poisson(5)
+  03_varied_bursts: Very different burst times (short and long processes mixed)
+      n = 10, arrival ~ N(4, 2), burst ~ N(12, 9), priority ~ Poisson(5)
+  04_spread_arrivals: Processes arrive spread out, so the CPU is sometimes idle
+      n = 8, arrival ~ N(20, 8), burst ~ N(4, 1.5), priority ~ Poisson(5)
